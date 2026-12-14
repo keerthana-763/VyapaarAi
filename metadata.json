@@ -1,0 +1,6 @@
+{
+  "name": "VyapaarAI",
+  "description": "VyapaarAI – AI-Powered Smart Business Assistant for small shop owners and local businesses in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
